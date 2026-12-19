@@ -28,8 +28,8 @@
 ### 📊 GitHub статистика
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ВАШ_GITHUB_НИК&show_icons=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ВАШ_GITHUB_НИК&layout=compact" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MaslyukovD&show_icons=true&theme=github_dark&locale=ru" alt="Статистика GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaslyukovD&layout=compact&theme=github_dark&locale=ru" alt="Языки" />
 </p>
 
 ---
